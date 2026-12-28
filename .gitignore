@@ -1,0 +1,16 @@
+# Python & testing caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local SQLite database (auto-created & seeded on startup)
+*.db
+
+# OS / Editor / Lock files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*
